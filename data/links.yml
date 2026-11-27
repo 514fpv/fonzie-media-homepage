@@ -16,6 +16,9 @@
     - title: About
       url: '/tftfn' # TODO: not implemented
       icon: fa-solid fa-info
+    - title: Contact
+      url: 'mailto:talesfromthefirstnations@gmail.com'
+      icon: fa-regular fa-envelope
     - title: Spotify
       url: 'https://open.spotify.com/show/7eSZmAjQyFIX6pvwM3L2wV'
       icon: fab fa-spotify
@@ -28,6 +31,9 @@
     - title: About
       url: '/pathwalker' # TODO: not implemented
       icon: fa-solid fa-info
+    - title: Contact
+      url: 'mailto:thepathwalkerpodcast@gmail.com'
+      icon: fa-regular fa-envelope
     - title: Spotify
       url: 'https://open.spotify.com/show/7jLdMienidiPSB9JrvOw04'
       icon: fab fa-spotify
@@ -37,6 +43,9 @@
     - title: About
       url: '/jcda' # TODO: not implemented
       icon: fa-solid fa-info
+    - title: Contact
+      url: 'mailto:jaysurecandoanything@gmail.com'
+      icon: fa-regular fa-envelope
     - title: Amazon
       url: 'https://www.amazon.com/stores/Jay-Idle/author/B0H5T4QVPM'
       icon: fab fa-amazon

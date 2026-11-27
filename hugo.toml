@@ -25,7 +25,7 @@ canonifyurls = true
   name = "Jay Idle"
 
 [params]
-  description = "Text about the site"
+  description = "Ancient Wisdom, New Discoveries"
   #images = ["logo.jpg"]
   startPageColumns = true
   welcomeText = "Fonzie Studio Podcasts"

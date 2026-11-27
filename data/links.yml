@@ -1,0 +1,60 @@
+---
+- group: Fonzie's Story
+  items:
+    - title: About
+      url: '/about' # TODO: not implemented
+      icon: fa-solid fa-info
+    - title: Facebook
+      url: 'https://www.facebook.com/profile.php?id=61570256117962'
+      icon: fab fa-facebook
+    - title: Instagram
+      url: 'https://www.instagram.com/fonziepodcasts'
+      icon: fab fa-instagram
+
+- group: Tales From the First Nation
+  items:
+    - title: About
+      url: '/tftfn' # TODO: not implemented
+      icon: fa-solid fa-info
+    - title: Spotify
+      url: 'https://open.spotify.com/show/7eSZmAjQyFIX6pvwM3L2wV'
+      icon: fab fa-spotify
+    - title: YouTube
+      url: 'https://www.youtube.com/@JayIdle-TFTFN'
+      icon: fab fa-youtube
+
+- group: The Pathwalker Podcast
+  items:
+    - title: About
+      url: '/pathwalker' # TODO: not implemented
+      icon: fa-solid fa-info
+    - title: Spotify
+      url: 'https://open.spotify.com/show/7jLdMienidiPSB9JrvOw04'
+      icon: fab fa-spotify
+
+- group: Jay Can Do Anything
+  items:
+    - title: About
+      url: '/jcda' # TODO: not implemented
+      icon: fa-solid fa-info
+    - title: Amazon
+      url: 'https://www.amazon.com/stores/Jay-Idle/author/B0H5T4QVPM'
+      icon: fab fa-amazon
+    - title: Spotify
+      url: 'https://open.spotify.com/show/12YZxNlbpTClHXXTjYzKLc'
+      icon: fab fa-spotify
+    - title: YouTube
+      url: 'https://www.youtube.com/@JayCanSureDoAnything'
+      icon: fab fa-youtube
+
+- group: Punday!
+  items:
+    - title: About
+      url: '/punday' # TODO: not implemented
+      icon: fa-solid fa-info
+    - title: Spotify
+      url: 'https://open.spotify.com/show/5261vzxpuplM4Lyji9eiO6'
+      icon: fab fa-spotify
+    - title: YouTube
+      url: 'https://www.youtube.com/@JayIdle'
+      icon: fab fa-youtube

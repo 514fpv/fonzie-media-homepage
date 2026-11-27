@@ -1,7 +1,7 @@
 ---
-- group: Fonzie's Story
+- group: Fonzie Studio Podcasts
   items:
-    - title: About
+    - title: Fonzie's Story
       url: '/about' # TODO: not implemented
       icon: fa-solid fa-info
     - title: Facebook
